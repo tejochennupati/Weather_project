@@ -26,7 +26,7 @@ Follow these steps to set up and execute the project locally on your machine:
 
 ### 1. Clone the Repository
 ```bash
-git clone [https://github.com/tejochennupati/Weather_project.git](https://github.com/tejochennupati/Weather_project.git)
+git clone https://github.com/tejochennupati/Weather_project.git
 cd Weather_project
 
 # Create the environment
@@ -37,3 +37,9 @@ python -m venv venv
 
 # Run application
 python weather.py
+'''
+---
+
+## 📝 License
+
+This project is open-source and available under the **MIT License**.
